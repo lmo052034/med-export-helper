@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/collect-notices.mjs */
 window.NOTICES = {
- "updated": "2026-11-30T02:18:17.647Z",
- "today": "2026-11-30",
+ "updated": "2026-12-01T09:39:08.990Z",
+ "today": "2026-12-01",
  "sources": [
   {
    "key": "bizinfo",
@@ -1602,6 +1602,24 @@ window.NOTICES = {
    "types": [
     "인증",
     "교육"
+   ],
+   "areas": [],
+   "regions": [],
+   "med": true
+  },
+  {
+   "first": "2026-12-01",
+   "title": "바이오헬스 산업전문인력 AI역량강화지원사업 성과교류회",
+   "org": "한국보건산업진흥원",
+   "src": "mohw",
+   "url": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=20&no1=4846&linkId=48953615&refMenuId=MENU01492&menuId=MENU01491&maxIndex=&minIndex=&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=&continent=&country=",
+   "posted": "2026-11-30",
+   "start": "",
+   "end": "",
+   "via": "보건산업진흥원 게시판",
+   "id": "n68zrqu",
+   "types": [
+    "기타"
    ],
    "areas": [],
    "regions": [],
