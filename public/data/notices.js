@@ -1,6 +1,6 @@
 /* 자동 생성: scripts/collect-notices.mjs */
 window.NOTICES = {
- "updated": "2026-12-03T20:46:55.232Z",
+ "updated": "2026-12-04T10:28:36.487Z",
  "today": "2026-12-04",
  "sources": [
   {
@@ -15,9 +15,9 @@ window.NOTICES = {
    "key": "khidi",
    "name": "한국보건산업진흥원 게시판 (보건복지부·의료기기협동조합 글)",
    "url": "https://www.khidi.or.kr/board?menuId=MENU01491",
-   "ok": true,
-   "count": 20,
-   "note": ""
+   "ok": false,
+   "count": 0,
+   "note": "fetch failed"
   }
  ],
  "items": [
