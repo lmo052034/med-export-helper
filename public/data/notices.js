@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/collect-notices.mjs */
 window.NOTICES = {
- "updated": "2026-12-04T10:28:36.487Z",
- "today": "2026-12-04",
+ "updated": "2026-12-05T02:42:43.484Z",
+ "today": "2026-12-05",
  "sources": [
   {
    "key": "bizinfo",
@@ -15,9 +15,9 @@ window.NOTICES = {
    "key": "khidi",
    "name": "한국보건산업진흥원 게시판 (보건복지부·의료기기협동조합 글)",
    "url": "https://www.khidi.or.kr/board?menuId=MENU01491",
-   "ok": false,
-   "count": 0,
-   "note": "fetch failed"
+   "ok": true,
+   "count": 20,
+   "note": ""
   }
  ],
  "items": [
@@ -1620,6 +1620,25 @@ window.NOTICES = {
    "id": "n68zrqu",
    "types": [
     "기타"
+   ],
+   "areas": [],
+   "regions": [],
+   "med": true
+  },
+  {
+   "first": "2026-12-05",
+   "title": "2026년 하반기 체외진단의료기기 허가 · 심사 민원설명회 개최 알림",
+   "org": "한국보건산업진흥원",
+   "src": "mohw",
+   "url": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=20&no1=4847&linkId=48954149&refMenuId=MENU01495&menuId=MENU01491&maxIndex=&minIndex=&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=&continent=&country=",
+   "posted": "2026-12-04",
+   "start": "",
+   "end": "",
+   "via": "보건산업진흥원 게시판",
+   "id": "nxbcxrp",
+   "types": [
+    "인증",
+    "교육"
    ],
    "areas": [],
    "regions": [],
