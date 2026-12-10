@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/collect-notices.mjs */
 window.NOTICES = {
- "updated": "2026-12-09T05:12:14.174Z",
- "today": "2026-12-09",
+ "updated": "2026-12-10T09:06:35.269Z",
+ "today": "2026-12-10",
  "sources": [
   {
    "key": "bizinfo",
@@ -536,26 +536,6 @@ window.NOTICES = {
    "med": true
   },
   {
-   "first": "2026-10-29",
-   "title": "유엔조달시장 진출을 위한 태국 시장개척단 참가기관 및 기업 모집 공고(참여기업 참여취소에 따른 추가모집)",
-   "org": "한국보건산업진흥원",
-   "src": "mohw",
-   "url": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=10&no1=169&linkId=48948540&menuId=MENU02458&maxIndex=00489506709998&minIndex=00489428759998&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=01&continent=&country=",
-   "posted": "2026-08-11",
-   "start": "",
-   "end": "",
-   "via": "보건산업진흥원 게시판",
-   "id": "n1k8c9ow",
-   "types": [
-    "기타"
-   ],
-   "areas": [
-    "동남아"
-   ],
-   "regions": [],
-   "med": true
-  },
-  {
    "first": "2026-10-30",
    "title": "AI 의료기술 정책 세미나 개최 안내",
    "org": "한국보건산업진흥원",
@@ -940,26 +920,6 @@ window.NOTICES = {
     "기타"
    ],
    "areas": [],
-   "regions": [],
-   "med": true
-  },
-  {
-   "first": "2026-11-10",
-   "title": "유엔조달시장 진출을 위한 태국 시장개척단 참가기관 및 기업 모집 공고(참여기업 참여취소에 따른 추가모집)",
-   "org": "한국보건산업진흥원",
-   "src": "mohw",
-   "url": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=10&no1=168&linkId=48948540&menuId=MENU02458&maxIndex=00489506709998&minIndex=00489428759998&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=01&continent=&country=",
-   "posted": "2026-08-11",
-   "start": "",
-   "end": "",
-   "via": "보건산업진흥원 게시판",
-   "id": "n1fvcbrj",
-   "types": [
-    "기타"
-   ],
-   "areas": [
-    "동남아"
-   ],
    "regions": [],
    "med": true
   },
