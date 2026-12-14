@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/collect-notices.mjs */
 window.NOTICES = {
- "updated": "2026-12-13T08:55:44.659Z",
- "today": "2026-12-13",
+ "updated": "2026-12-14T09:14:46.429Z",
+ "today": "2026-12-14",
  "sources": [
   {
    "key": "bizinfo",
