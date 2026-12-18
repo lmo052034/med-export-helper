@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/collect-notices.mjs */
 window.NOTICES = {
- "updated": "2026-12-17T23:59:28.105Z",
- "today": "2026-12-18",
+ "updated": "2026-12-18T23:58:41.023Z",
+ "today": "2026-12-19",
  "sources": [
   {
    "key": "bizinfo",
@@ -1601,6 +1601,45 @@ window.NOTICES = {
     "교육"
    ],
    "areas": [],
+   "regions": [],
+   "med": true
+  },
+  {
+   "first": "2026-12-19",
+   "title": "의료기기 판매·임대업자를 위한 유통품질관리기준(GSP)",
+   "org": "한국의료기기산업협회",
+   "src": "mohw",
+   "url": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=20&no1=4849&linkId=48958306&refMenuId=MENU01496&menuId=MENU01491&maxIndex=&minIndex=&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=&continent=&country=",
+   "posted": "2026-12-18",
+   "start": "",
+   "end": "",
+   "via": "보건산업진흥원 게시판",
+   "id": "na6du2f",
+   "types": [
+    "기타"
+   ],
+   "areas": [],
+   "regions": [],
+   "med": true
+  },
+  {
+   "first": "2026-12-19",
+   "title": "FDA 사이버보안 규제 대응: 위협 모델링, SBOM, 테스팅 중심 실무 워크숍 교육 안내",
+   "org": "한국의료기기공업협동조합",
+   "src": "kmdica",
+   "url": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=20&no1=4848&linkId=48958305&refMenuId=MENU01496&menuId=MENU01491&maxIndex=&minIndex=&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=&continent=&country=",
+   "posted": "2026-12-18",
+   "start": "",
+   "end": "",
+   "via": "보건산업진흥원 게시판",
+   "id": "n1p47mk5",
+   "types": [
+    "인증",
+    "교육"
+   ],
+   "areas": [
+    "북미"
+   ],
    "regions": [],
    "med": true
   }
