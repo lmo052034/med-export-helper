@@ -1,7 +1,7 @@
 /* 자동 생성: scripts/collect-notices.mjs */
 window.NOTICES = {
- "updated": "2027-01-01T01:44:06.063Z",
- "today": "2027-01-01",
+ "updated": "2027-01-02T01:44:54.063Z",
+ "today": "2027-01-02",
  "sources": [
   {
    "key": "bizinfo",
@@ -518,24 +518,6 @@ window.NOTICES = {
    "med": true
   },
   {
-   "first": "2026-10-29",
-   "title": "2026년 GHKOL 국제의료사업 실무특화 컨설팅 사업 공고(~9.16.(수) 까지)",
-   "org": "한국보건산업진흥원",
-   "src": "mohw",
-   "url": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=10&no1=170&linkId=48949465&menuId=MENU02458&maxIndex=00489506709998&minIndex=00489428759998&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=01&continent=&country=",
-   "posted": "2026-09-03",
-   "start": "",
-   "end": "",
-   "via": "보건산업진흥원 게시판",
-   "id": "nbk97yf",
-   "types": [
-    "기타"
-   ],
-   "areas": [],
-   "regions": [],
-   "med": true
-  },
-  {
    "first": "2026-10-30",
    "title": "AI 의료기술 정책 세미나 개최 안내",
    "org": "한국보건산업진흥원",
@@ -900,24 +882,6 @@ window.NOTICES = {
    "types": [
     "전시",
     "마케팅"
-   ],
-   "areas": [],
-   "regions": [],
-   "med": true
-  },
-  {
-   "first": "2026-11-10",
-   "title": "2026년 GHKOL 국제의료사업 실무특화 컨설팅 사업 공고(~9.16.(수) 까지)",
-   "org": "한국보건산업진흥원",
-   "src": "mohw",
-   "url": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=10&no1=169&linkId=48949465&menuId=MENU02458&maxIndex=00489506709998&minIndex=00489428759998&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=01&continent=&country=",
-   "posted": "2026-09-03",
-   "start": "",
-   "end": "",
-   "via": "보건산업진흥원 게시판",
-   "id": "n1loilip",
-   "types": [
-    "기타"
    ],
    "areas": [],
    "regions": [],
